@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vansh Thakare - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <button onclick="showSection('home')" class="active" id="btn-home">Home</button>
+            <button onclick="showSection('about')" id="btn-about">About</button>
+            <button onclick="showSection('skills')" id="btn-skills">Skills</button>
+            <button onclick="showSection('academics')" id="btn-academics">Scores</button>
+            <button onclick="showSection('projects')" id="btn-projects">Projects</button>
+            <button onclick="showSection('certificates')" id="btn-certificates">Certificates</button>
+        </nav>
+    </header>
+
+    <main>
+        <div id="home" class="section active">
+            <h1 class="hero-title">Welcome to My Portfolio</h1>
+            <div class="profile-container">
+                <img src="myphoto.jpeg" alt="Vansh Thakare" class="profile-photo">
+                <h2 class="profile-name">Vansh Thakare</h2>
+                <p class="profile-details">First-Year Student</p>
+                <p class="profile-details"><strong>Branch:</strong> Information Technology</p>
+                <p class="profile-details"><strong>College:</strong> MIT AOE</p>
+            </div>
+        </div>
+
+        <div id="about" class="section">
+            <h2>About Me</h2>
+            <div class="card">
+                <p>I am a first-year Information Technology student based in Wani, Maharashtra. I have a strong foundation in programming, with an aptitude for logical thinking and problem-solving. Beyond academics, I have a keen interest in financial markets, equity investing, and automotive mechanics.</p>
+            </div>
+        </div>
+
+        <div id="skills" class="section">
+            <h2>Technical Skills</h2>
+            <div class="grid">
+                <div class="card" style="text-align: center; padding: 2rem;">
+                    <h3>C Language</h3>
+                    <p>Algorithm development, logic building, and implementing strict control structures.</p>
+                </div>
+                <div class="card" style="text-align: center; padding: 2rem;">
+                    <h3>Python</h3>
+                    <p>Data structures, dictionaries, loops, and solving complex algorithmic test cases.</p>
+                </div>
+                <div class="card" style="text-align: center; padding: 2rem;">
+                    <h3>HTML / CSS</h3>
+                    <p>Web structuring and UI styling to build clean, interactive digital interfaces.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="academics" class="section">
+            <h2>Academics & Scores</h2>
+            <div class="grid">
+                <div class="score-box">
+                    <h3>95.30%</h3>
+                    <p>MHT-CET Percentile</p>
+                </div>
+                <div class="score-box">
+                    <h3>89.67%</h3>
+                    <p>JEE Main Percentile</p>
+                </div>
+                <div class="score-box">
+                    <h3>8.23</h3>
+                    <p>First Sem CGPA</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="projects" class="section">
+            <h2>Projects & Experience</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Hostel Energy Saver</h3>
+                    <p>An innovative hardware concept utilizing sensors to automatically optimize and reduce energy consumption in hostel rooms.</p>
+                </div>
+                <div class="card">
+                    <h3>Python Logic & Data Structures</h3>
+                    <p>Developed practical solutions for various Python exercises, focusing on implementing dictionaries, loops, and algorithmic test cases.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="certificates" class="section">
+            <h2>My Certificates</h2>
+            <div class="grid">
+                <div>
+                    <img src="cert1.jpeg" alt="AI FLUENCY 1" class="certificate-img">
+                    <p style="text-align: center; margin-top: 0.5rem; color: var(--text-muted);">Certificate 1 Name</p>
+                </div>
+                <div>
+                    <img src="cert2.jpeg" alt="AI FLUENCY 2" class="certificate-img">
+                    <p style="text-align: center; margin-top: 0.5rem; color: var(--text-muted);">Certificate 2 Name</p>
+                </div>
+                <div>
+                    <img src="cert3.jpeg" alt="AI FLUENCY 3" class="certificate-img">
+                    <p style="text-align: center; margin-top: 0.5rem; color: var(--text-muted);">Certificate 3 Name</p>
+                </div>
+                <div>
+                    <img src="cert4.jpeg" alt="CLAUDE 101" class="certificate-img">
+                    <p style="text-align: center; margin-top: 0.5rem; color: var(--text-muted);">Certificate 4 Name</p>
+                </div>
+                <div>
+                    <img src="cert5.jpeg" alt="CISCO 2" class="certificate-img">
+                    <p style="text-align: center; margin-top: 0.5rem; color: var(--text-muted);">Certificate 5 Name</p>
+                </div>
+                <div>
+                    <img src="cert6.jpeg" alt="IBM" class="certificate-img">
+                    <p style="text-align: center; margin-top: 0.5rem; color: var(--text-muted);">Certificate 6 Name</p>
+                </div>
+                <div>
+                    <img src="cert7.jpeg" alt="CISCO 1" class="certificate-img">
+                    <p style="text-align: center; margin-top: 0.5rem; color: var(--text-muted);">Certificate 7 Name</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(sec => sec.classList.remove('active'));
+            const buttons = document.querySelectorAll('nav button');
+            buttons.forEach(btn => btn.classList.remove('active'));
+            document.getElementById(sectionId).classList.add('active');
+            document.getElementById('btn-' + sectionId).classList.add('active');
+        }
+    </script>
+</body>
+</html>
